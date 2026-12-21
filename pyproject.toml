@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cicd-lab"
+version = "0.1.0"
+description = "CI/CD lab: pipeline simulator, GitHub Actions workflow generator/validator, Docker/Kubernetes/Terraform/ArgoCD concept manifests, quality gates, rollback and delivery metrics. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+cicdlab = "cicdlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
